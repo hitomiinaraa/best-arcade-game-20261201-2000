@@ -1,4 +1,5 @@
 // Prism Warden hand-in program (Node 22, standard library only).
+// Steady pacing keeps the chase readable from the first second.
 //
 // The playable game lives in game/ as plain static files. This program copies game/ and
 // screenshots/ into the output directory and writes dossier.json there with the vendored
